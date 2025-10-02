@@ -1,0 +1,433 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@400;500&display=swap');
+@import "tailwindcss";
+
+/* Custom styles for Petvizo Link Tree */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Roboto', Arial, sans-serif;
+  background: linear-gradient(135deg, #f9e7d7 0%, #f7cac9 100%);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow-x: hidden;
+}
+
+.container {
+  background: #fff;
+  border-radius: 24px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.12);
+  padding: 32px 24px;
+  margin: 48px auto 0 auto;
+  max-width: 400px;
+  width: 100%;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.profile-logo {
+  position: relative;
+  display: inline-block;
+  margin: 0 auto 16px auto;
+}
+
+.avatar {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #f7cac9;
+  display: block;
+}
+
+.blue-tick {
+  position: absolute;
+  bottom: 5px;
+  right: 5px;
+  width: 28px !important;
+  height: 28px !important;
+  border-radius: 50%;
+  background: white;
+  padding: 0px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  border: 0px solid white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.username-with-tick {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+h1 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 2rem;
+  margin: 0;
+  color: black;
+}
+
+.blue-tick-inline {
+  width: 20px !important;
+  height: 20px !important;
+  flex-shrink: 0;
+}
+
+p {
+  color: #666;
+  margin-bottom: 24px;
+}
+
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+}
+
+.product-link-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+}
+
+.link-btn {
+  background: linear-gradient(90deg, #f7cac9 0%, #f9e7d7 100%);
+  color: #333;
+  font-weight: 500;
+  border: none;
+  border-radius: 12px;
+  padding: 18px 60px 18px 18px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: box-shadow 0.2s, transform 0.2s;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 12px;
+  margin-bottom: 8px;
+  position: relative;
+  width: 100%;
+  min-height: 68px;
+}
+
+.link-btn-with-dots {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+}
+
+.dots-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  font-size: 1.6rem;
+  color: orange;
+  transition: color 0.2s;
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+  min-width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dots-btn:hover .dots-icon {
+  color: #ff6600;
+}
+
+.dots-icon {
+  font-size: 1.8rem;
+  vertical-align: middle;
+  pointer-events: none;
+}
+
+.link-btn:hover {
+  box-shadow: 0 4px 16px rgba(0,0,0,0.16);
+  transform: translateY(-2px) scale(1.03);
+}
+
+.socials {
+  margin-top: 32px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.socials a {
+  color: #f7cac9;
+  font-size: 1.8rem;
+  transition: color 0.2s;
+}
+
+.socials a .fa-envelope {
+  color: #ff9068;
+}
+
+.socials a:hover {
+  color: #333;
+}
+
+/* Copyright section */
+.copyright {
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid #f0f0f0;
+  text-align: center;
+}
+
+.copyright p {
+  margin: 4px 0;
+  font-size: 0.8rem;
+  color: #999;
+}
+
+.powered-by {
+  font-size: 0.75rem !important;
+  color: #bbb !important;
+}
+
+/* Share popup styles */
+.share-popup {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: -100%;
+  z-index: 9999;
+  transition: bottom 0.35s cubic-bezier(.4,0,.2,1);
+  pointer-events: none;
+}
+
+.share-popup.active {
+  bottom: 0;
+  pointer-events: auto;
+}
+
+.share-popup-content {
+  background: #fff;
+  border-radius: 24px 24px 0 0;
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 32px 18px 24px 18px;
+  box-shadow: 0 -8px 32px rgba(0,0,0,0.12);
+  position: relative;
+  top: 0;
+}
+
+.close-popup {
+  position: absolute;
+  right: 18px;
+  top: 18px;
+  font-size: 2rem;
+  color: #f7cac9;
+  cursor: pointer;
+}
+
+.share-popup-title {
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 20px;
+  margin-top: 8px;
+}
+
+.share-product-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.share-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px 24px;
+  justify-content: center;
+}
+
+.share-option {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  width: 70px;
+  margin-bottom: 8px;
+}
+
+.share-icon-circle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  margin-bottom: 8px;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.share-icon-circle:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.share-icon-circle i {
+  font-size: 36px;
+  transition: all 0.2s;
+}
+
+/* Brand-specific icon colors */
+.copy-link i {
+  color: #6c757d;
+}
+
+.x-twitter i {
+  color: #000000;
+}
+
+.facebook i {
+  color: #1877F2;
+}
+
+.whatsapp i {
+  color: #25D366;
+}
+
+.linkedin i {
+  color: #0A66C2;
+}
+
+.messenger i {
+  color: #006AFF;
+}
+
+.snapchat-logo {
+  background: transparent;
+  border: none;
+}
+.snapchat-logo:hover {
+  transform: scale(1.1);
+}
+
+.social-logo {
+  width: 42px !important;
+  height: 42px !important;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.email i {
+  color: #EA4335;
+}
+
+/* Ensure emojis are hidden when icons load */
+.share-icon-circle i::before {
+  font-family: "Font Awesome 6 Free", "Font Awesome 6 Brands";
+}
+
+.socials i::before {
+  font-family: "Font Awesome 6 Free", "Font Awesome 6 Brands";
+}
+
+/* Show emoji if Font Awesome doesn't load */
+i {
+  font-style: normal;
+}
+
+.share-label {
+  font-size: 0.9rem;
+  color: #333;
+  text-align: center;
+}
+
+/* Responsive styles */
+@media (max-width: 500px) {
+  .container {
+    padding: 18px 16px;
+    margin: 18px 16px 0 16px;
+    max-width: calc(100vw - 32px);
+  }
+  
+  h1 {
+    font-size: 1.5rem;
+  }
+  
+  .link-btn {
+    font-size: 0.9rem;
+    padding: 12px 50px 12px 12px;
+    gap: 12px;
+  }
+  
+  .link-btn span {
+    line-height: 1.3;
+    overflow-wrap: break-word;
+    word-break: break-word;
+  }
+  
+  .dots-btn {
+    right: 12px;
+    font-size: 1.8rem;
+    color: orange;
+  }
+  
+  .dots-btn:hover .dots-icon {
+    color: #ff6600;
+  }
+  
+  .copyright {
+    margin-top: 20px;
+    padding-top: 16px;
+  }
+  
+  .copyright p {
+    font-size: 0.75rem;
+  }
+}
+
+/* Remove default link styles */
+.text-decoration-none {
+  text-decoration: none !important;
+}
+
+.text-inherit {
+  color: inherit !important;
+}
+
+.no-underline {
+  text-decoration: none !important;
+}
+
+/* Text wrapping for product names */
+.link-btn span {
+  overflow-wrap: break-word;
+  word-break: break-word;
+  hyphens: auto;
+  line-height: 1.4;
+}
+
+/* Ensure product link doesn't overflow */
+.link-btn a {
+  min-width: 0;
+  flex: 1;
+  padding-right: 8px;
+}

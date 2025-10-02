@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pet Shop Linktree</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://kit.fontawesome.com/2c36e9b7b6.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <div class="container">
+    <img src="https://images.unsplash.com/photo-1518717758536-85ae29035b6d?auto=format&fit=facearea&w=256&h=256&facepad=2" alt="Petvizo Avatar" class="avatar">
+  <h1 style="color: orange;">Petvizo</h1>
+    <p>Your one-stop shop for all pet products! 🐾</p>
+
+    <!-- Product Section -->
+    <div class="product-section">
+      <!-- <h2 style="margin-top:32px; font-size:1.2rem; color:#333;">Product Links</h2> -->
+      <div class="links" style="margin-bottom:18px;">
+        <!-- Product Rows with Share Button and Popup for Each -->
+        <div class="product-link-row">
+          <div class="link-btn link-btn-with-dots" style="display:flex;align-items:center;gap:12px;flex:1;">
+            <a href="https://petvizo.com/products/halloween-pet-bat-wings-costume-for-dogs-and-cats" target="_blank" style="display:flex;align-items:center;gap:12px;flex:1;text-decoration:none;color:inherit;">
+              <img src="https://petvizo.com/cdn/shop/files/batwings.png?v=1758790029&width=823" alt="Halloween Pet Bat Wings Costume" style="width:48px;height:48px;object-fit:cover;border-radius:8px;order:-1;">
+              <span>Halloween Pet Bat Wings Costume for Dogs and Cats</span>
+            </a>
+            <button class="dots-btn" onclick="openSharePopup('batwings')" tabindex="0">
+              <span class="dots-icon">&#8942;</span>
+            </button>
+          </div>
+        </div>
+        <div id="share-popup-batwings" class="share-popup">
+          <div class="share-popup-content">
+            <span class="close-popup" onclick="closeSharePopup('batwings')">&times;</span>
+            <div class="share-product-card">
+              <img src="https://petvizo.com/cdn/shop/files/batwings.png?v=1758790029&width=823" alt="Halloween Pet Bat Wings Costume" style="width:80px;height:80px;object-fit:cover;border-radius:12px;">
+              <div style="font-weight:600;margin-top:12px;">Halloween Pet Bat Wings Costume for Dogs and Cats</div>
+            </div>
+            <div class="share-options">
+              <div class="share-option" onclick="copyLink('https://petvizo.com/products/halloween-pet-bat-wings-costume-for-dogs-and-cats')">
+                <span class="share-icon-circle"><i class="fas fa-link"></i></span>
+                <div class="share-label">Copy Link</div>
+              </div>
+              <div class="share-option" onclick="shareTo('x', 'https://petvizo.com/products/halloween-pet-bat-wings-costume-for-dogs-and-cats', 'Halloween Pet Bat Wings Costume for Dogs and Cats')">
+                <span class="share-icon-circle"><i class="fab fa-twitter"></i></span><div class="share-label">Twitter</div>
+              </div>
+              <div class="share-option" onclick="shareTo('facebook', 'https://petvizo.com/products/halloween-pet-bat-wings-costume-for-dogs-and-cats', 'Halloween Pet Bat Wings Costume for Dogs and Cats')">
+                <span class="share-icon-circle"><i class="fab fa-facebook-f"></i></span><div class="share-label">Facebook</div>
+              </div>
+              <div class="share-option" onclick="shareTo('whatsapp', 'https://petvizo.com/products/halloween-pet-bat-wings-costume-for-dogs-and-cats', 'Halloween Pet Bat Wings Costume for Dogs and Cats')">
+                <span class="share-icon-circle"><i class="fab fa-whatsapp"></i></span><div class="share-label">WhatsApp</div>
+              </div>
+              <div class="share-option" onclick="shareTo('linkedin', 'https://petvizo.com/products/halloween-pet-bat-wings-costume-for-dogs-and-cats', 'Halloween Pet Bat Wings Costume for Dogs and Cats')">
+                <span class="share-icon-circle"><i class="fab fa-linkedin-in"></i></span><div class="share-label">LinkedIn</div>
+              </div>
+              <div class="share-option" onclick="shareTo('messenger', 'https://petvizo.com/products/halloween-pet-bat-wings-costume-for-dogs-and-cats', 'Halloween Pet Bat Wings Costume for Dogs and Cats')">
+                <span class="share-icon-circle"><i class="fab fa-facebook-messenger"></i></span><div class="share-label">Messenger</div>
+              </div>
+              <div class="share-option" onclick="shareTo('snapchat', 'https://petvizo.com/products/halloween-pet-bat-wings-costume-for-dogs-and-cats', 'Halloween Pet Bat Wings Costume for Dogs and Cats')">
+                <span class="share-icon-circle"><i class="fab fa-snapchat-ghost"></i></span><div class="share-label">Snapchat</div>
+              </div>
+              <div class="share-option" onclick="shareTo('email', 'https://petvizo.com/products/halloween-pet-bat-wings-costume-for-dogs-and-cats', 'Halloween Pet Bat Wings Costume for Dogs and Cats')">
+                <span class="share-icon-circle"><i class="fas fa-envelope"></i></span><div class="share-label">Email</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Repeat for each product -->
+        <div class="product-link-row">
+          <div class="link-btn link-btn-with-dots" style="display:flex;align-items:center;gap:12px;flex:1;">
+            <a href="https://petvizo.com/products/bouncing-dog-toy-with-sounds" target="_blank" style="display:flex;align-items:center;gap:12px;flex:1;text-decoration:none;color:inherit;">
+              <img src="https://petvizo.com/cdn/shop/files/TwXd9FiY4LFQQe4F.webp?v=1757597495&width=823" alt="Bouncing Dog Toy with Sounds" style="width:48px;height:48px;object-fit:cover;border-radius:8px;order:-1;">
+              <span>Bouncing Dog Toy with Sounds</span>
+            </a>
+            <button class="dots-btn" onclick="openSharePopup('bouncingdog')" tabindex="0">
+              <span class="dots-icon">&#8942;</span>
+            </button>
+          </div>
+        </div>
+        <div id="share-popup-bouncingdog" class="share-popup">
+          <div class="share-popup-content">
+            <span class="close-popup" onclick="closeSharePopup('bouncingdog')">&times;</span>
+            <div class="share-product-card">
+              <img src="https://petvizo.com/cdn/shop/files/TwXd9FiY4LFQQe4F.webp?v=1757597495&width=823" alt="Bouncing Dog Toy with Sounds" style="width:80px;height:80px;object-fit:cover;border-radius:12px;">
+              <div style="font-weight:600;margin-top:12px;">Bouncing Dog Toy with Sounds</div>
+            </div>
+            <div class="share-options">
+              <div class="share-option" onclick="copyLink('https://petvizo.com/products/bouncing-dog-toy-with-sounds')">
+                <span class="share-icon-circle"><i class="fas fa-link"></i></span>
+                <div class="share-label">Copy Link</div>
+              </div>
+              <div class="share-option" onclick="shareTo('x', 'https://petvizo.com/products/bouncing-dog-toy-with-sounds', 'Bouncing Dog Toy with Sounds')">
+                <span class="share-icon-circle"><i class="fab fa-x-twitter"></i></span><div class="share-label">X</div>
+              </div>
+              <div class="share-option" onclick="shareTo('facebook', 'https://petvizo.com/products/bouncing-dog-toy-with-sounds', 'Bouncing Dog Toy with Sounds')">
+                <span class="share-icon-circle"><i class="fab fa-facebook"></i></span><div class="share-label">Facebook</div>
+              </div>
+              <div class="share-option" onclick="shareTo('whatsapp', 'https://petvizo.com/products/bouncing-dog-toy-with-sounds', 'Bouncing Dog Toy with Sounds')">
+                <span class="share-icon-circle"><i class="fab fa-whatsapp"></i></span><div class="share-label">WhatsApp</div>
+              </div>
+              <div class="share-option" onclick="shareTo('linkedin', 'https://petvizo.com/products/bouncing-dog-toy-with-sounds', 'Bouncing Dog Toy with Sounds')">
+                <span class="share-icon-circle"><i class="fab fa-linkedin"></i></span><div class="share-label">LinkedIn</div>
+              </div>
+              <div class="share-option" onclick="shareTo('messenger', 'https://petvizo.com/products/bouncing-dog-toy-with-sounds', 'Bouncing Dog Toy with Sounds')">
+                <span class="share-icon-circle"><i class="fab fa-facebook-messenger"></i></span><div class="share-label">Messenger</div>
+              </div>
+              <div class="share-option" onclick="shareTo('snapchat', 'https://petvizo.com/products/bouncing-dog-toy-with-sounds', 'Bouncing Dog Toy with Sounds')">
+                <span class="share-icon-circle"><i class="fab fa-snapchat"></i></span><div class="share-label">Snapchat</div>
+              </div>
+              <div class="share-option" onclick="shareTo('email', 'https://petvizo.com/products/bouncing-dog-toy-with-sounds', 'Bouncing Dog Toy with Sounds')">
+                <span class="share-icon-circle"><i class="fas fa-envelope"></i></span><div class="share-label">Email</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-link-row">
+          <div class="link-btn link-btn-with-dots" style="display:flex;align-items:center;gap:12px;flex:1;">
+            <a href="https://petvizo.com/products/cat-sleeping-bag-bed-one-piece" target="_blank" style="display:flex;align-items:center;gap:12px;flex:1;text-decoration:none;color:inherit;">
+              <img src="https://petvizo.com/cdn/shop/files/catbed-2.jpg?v=1759231219&width=823" alt="Cat Sleeping Bag Bed One Piece" style="width:48px;height:48px;object-fit:cover;border-radius:8px;order:-1;">
+              <span>Cat Sleeping Bag Bed One Piece</span>
+            </a>
+            <button class="dots-btn" onclick="openSharePopup('catsleepingbag')" tabindex="0">
+              <span class="dots-icon">&#8942;</span>
+            </button>
+          </div>
+        </div>
+        <div id="share-popup-catsleepingbag" class="share-popup">
+          <div class="share-popup-content">
+            <span class="close-popup" onclick="closeSharePopup('catsleepingbag')">&times;</span>
+            <div class="share-product-card">
+              <img src="https://petvizo.com/cdn/shop/files/catbed-2.jpg?v=1759231219&width=823" alt="Cat Sleeping Bag Bed One Piece" style="width:80px;height:80px;object-fit:cover;border-radius:12px;">
+              <div style="font-weight:600;margin-top:12px;">Cat Sleeping Bag Bed One Piece</div>
+            </div>
+            <div class="share-options">
+              <div class="share-option" onclick="copyLink('https://petvizo.com/products/cat-sleeping-bag-bed-one-piece')">
+                <i class="fas fa-link"></i>
+                <div class="share-label">Copy Link</div>
+              </div>
+              <div class="share-option"><i class="fab fa-x-twitter"></i><div class="share-label">X</div></div>
+              <div class="share-option"><i class="fab fa-facebook"></i><div class="share-label">Facebook</div></div>
+              <div class="share-option"><i class="fab fa-whatsapp"></i><div class="share-label">WhatsApp</div></div>
+              <div class="share-option"><i class="fab fa-linkedin"></i><div class="share-label">LinkedIn</div></div>
+              <div class="share-option"><i class="fab fa-facebook-messenger"></i><div class="share-label">Messenger</div></div>
+              <div class="share-option"><i class="fab fa-snapchat"></i><div class="share-label">Snapchat</div></div>
+              <div class="share-option"><i class="fas fa-envelope"></i><div class="share-label">Email</div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Repeat for all other products in the same pattern -->
+        <!-- Duck Feeder Toy -->
+        <div class="product-link-row">
+          <div class="link-btn link-btn-with-dots" style="display:flex;align-items:center;gap:12px;flex:1;">
+            <a href="https://petvizo.com/products/duck-feeder-toy" target="_blank" style="display:flex;align-items:center;gap:12px;flex:1;text-decoration:none;color:inherit;">
+              <img src="https://petvizo.com/cdn/shop/files/INYDnAOhWV7G6KIm.webp?v=1758967717&width=823" alt="Duck Feeder Toy" style="width:48px;height:48px;object-fit:cover;border-radius:8px;order:-1;">
+              <span>Duck Feeder Toy</span>
+            </a>
+            <button class="dots-btn" onclick="openSharePopup('duckfeeder')" tabindex="0">
+              <span class="dots-icon">&#8942;</span>
+            </button>
+          </div>
+        </div>
+        <div id="share-popup-duckfeeder" class="share-popup">
+          <div class="share-popup-content">
+            <span class="close-popup" onclick="closeSharePopup('duckfeeder')">&times;</span>
+            <div class="share-product-card">
+              <img src="https://petvizo.com/cdn/shop/files/INYDnAOhWV7G6KIm.webp?v=1758967717&width=823" alt="Duck Feeder Toy" style="width:80px;height:80px;object-fit:cover;border-radius:12px;">
+              <div style="font-weight:600;margin-top:12px;">Duck Feeder Toy</div>
+            </div>
+            <div class="share-options">
+              <div class="share-option" onclick="copyLink('https://petvizo.com/products/duck-feeder-toy')">
+                <i class="fas fa-link"></i>
+                <div class="share-label">Copy Link</div>
+              </div>
+              <div class="share-option"><i class="fab fa-x-twitter"></i><div class="share-label">X</div></div>
+              <div class="share-option"><i class="fab fa-facebook"></i><div class="share-label">Facebook</div></div>
+              <div class="share-option"><i class="fab fa-whatsapp"></i><div class="share-label">WhatsApp</div></div>
+              <div class="share-option"><i class="fab fa-linkedin"></i><div class="share-label">LinkedIn</div></div>
+              <div class="share-option"><i class="fab fa-facebook-messenger"></i><div class="share-label">Messenger</div></div>
+              <div class="share-option"><i class="fab fa-snapchat"></i><div class="share-label">Snapchat</div></div>
+              <div class="share-option"><i class="fas fa-envelope"></i><div class="share-label">Email</div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pet Dog Rubber Ball Toys -->
+        <div class="product-link-row">
+          <div class="link-btn link-btn-with-dots" style="display:flex;align-items:center;gap:12px;flex:1;">
+            <a href="https://petvizo.com/products/pet-dog-rubber-ball-toys-for-dogs" target="_blank" style="display:flex;align-items:center;gap:12px;flex:1;text-decoration:none;color:inherit;">
+              <img src="https://petvizo.com/cdn/shop/files/7Emg7fATAN1fd8KF.webp?v=1758951042&width=823" alt="Pet Dog Rubber Ball Toys" style="width:48px;height:48px;object-fit:cover;border-radius:8px;order:-1;">
+              <span>Pet Dog Rubber Ball Toys</span>
+            </a>
+            <button class="dots-btn" onclick="openSharePopup('rubberball')" tabindex="0">
+              <span class="dots-icon">&#8942;</span>
+            </button>
+          </div>
+        </div>
+        <div id="share-popup-rubberball" class="share-popup">
+          <div class="share-popup-content">
+            <span class="close-popup" onclick="closeSharePopup('rubberball')">&times;</span>
+            <div class="share-product-card">
+              <img src="https://petvizo.com/cdn/shop/files/7Emg7fATAN1fd8KF.webp?v=1758951042&width=823" alt="Pet Dog Rubber Ball Toys" style="width:80px;height:80px;object-fit:cover;border-radius:12px;">
+              <div style="font-weight:600;margin-top:12px;">Pet Dog Rubber Ball Toys</div>
+            </div>
+            <div class="share-options">
+              <div class="share-option" onclick="copyLink('https://petvizo.com/products/pet-dog-rubber-ball-toys-for-dogs')">
+                <i class="fas fa-link"></i>
+                <div class="share-label">Copy Link</div>
+              </div>
+              <div class="share-option"><i class="fab fa-x-twitter"></i><div class="share-label">X</div></div>
+              <div class="share-option"><i class="fab fa-facebook"></i><div class="share-label">Facebook</div></div>
+              <div class="share-option"><i class="fab fa-whatsapp"></i><div class="share-label">WhatsApp</div></div>
+              <div class="share-option"><i class="fab fa-linkedin"></i><div class="share-label">LinkedIn</div></div>
+              <div class="share-option"><i class="fab fa-facebook-messenger"></i><div class="share-label">Messenger</div></div>
+              <div class="share-option"><i class="fab fa-snapchat"></i><div class="share-label">Snapchat</div></div>
+              <div class="share-option"><i class="fas fa-envelope"></i><div class="share-label">Email</div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- FetchPro Automatic Dog Ball Launcher -->
+        <div class="product-link-row">
+          <div class="link-btn link-btn-with-dots" style="display:flex;align-items:center;gap:12px;flex:1;">
+            <a href="https://petvizo.com/products/fetchpro-automatic-dog-ball-launcher" target="_blank" style="display:flex;align-items:center;gap:12px;flex:1;text-decoration:none;color:inherit;">
+              <img src="https://petvizo.com/cdn/shop/files/xXWEoiQtMHc4R2eXPsua.webp?v=1758946508&width=823" alt="FetchPro Automatic Dog Ball Launcher" style="width:48px;height:48px;object-fit:cover;border-radius:8px;order:-1;">
+              <span>FetchPro Automatic Dog Ball Launcher</span>
+            </a>
+            <button class="dots-btn" onclick="openSharePopup('fetchpro')" tabindex="0">
+              <span class="dots-icon">&#8942;</span>
+            </button>
+          </div>
+        </div>
+        <div id="share-popup-fetchpro" class="share-popup">
+          <div class="share-popup-content">
+            <span class="close-popup" onclick="closeSharePopup('fetchpro')">&times;</span>
+            <div class="share-product-card">
+              <img src="https://petvizo.com/cdn/shop/files/xXWEoiQtMHc4R2eXPsua.webp?v=1758946508&width=823" alt="FetchPro Automatic Dog Ball Launcher" style="width:80px;height:80px;object-fit:cover;border-radius:12px;">
+              <div style="font-weight:600;margin-top:12px;">FetchPro Automatic Dog Ball Launcher</div>
+            </div>
+            <div class="share-options">
+              <div class="share-option" onclick="copyLink('https://petvizo.com/products/fetchpro-automatic-dog-ball-launcher')">
+                <i class="fas fa-link"></i>
+                <div class="share-label">Copy Link</div>
+              </div>
+              <div class="share-option"><i class="fab fa-x-twitter"></i><div class="share-label">X</div></div>
+              <div class="share-option"><i class="fab fa-facebook"></i><div class="share-label">Facebook</div></div>
+              <div class="share-option"><i class="fab fa-whatsapp"></i><div class="share-label">WhatsApp</div></div>
+              <div class="share-option"><i class="fab fa-linkedin"></i><div class="share-label">LinkedIn</div></div>
+              <div class="share-option"><i class="fab fa-facebook-messenger"></i><div class="share-label">Messenger</div></div>
+              <div class="share-option"><i class="fab fa-snapchat"></i><div class="share-label">Snapchat</div></div>
+              <div class="share-option"><i class="fas fa-envelope"></i><div class="share-label">Email</div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Electric Cat Massager -->
+        <div class="product-link-row">
+          <div class="link-btn link-btn-with-dots" style="display:flex;align-items:center;gap:12px;flex:1;">
+            <a href="https://petvizo.com/products/electric-cat-massager" target="_blank" style="display:flex;align-items:center;gap:12px;flex:1;text-decoration:none;color:inherit;">
+              <img src="https://petvizo.com/cdn/shop/files/AEK7bDlZEJISvzSR.webp?v=1757329423&width=823" alt="Electric Cat Massager" style="width:48px;height:48px;object-fit:cover;border-radius:8px;order:-1;">
+              <span>Electric Cat Massager</span>
+            </a>
+            <button class="dots-btn" onclick="openSharePopup('catmassager')" tabindex="0">
+              <span class="dots-icon">&#8942;</span>
+            </button>
+          </div>
+        </div>
+        <div id="share-popup-catmassager" class="share-popup">
+          <div class="share-popup-content">
+            <span class="close-popup" onclick="closeSharePopup('catmassager')">&times;</span>
+            <div class="share-product-card">
+              <img src="https://petvizo.com/cdn/shop/files/AEK7bDlZEJISvzSR.webp?v=1757329423&width=823" alt="Electric Cat Massager" style="width:80px;height:80px;object-fit:cover;border-radius:12px;">
+              <div style="font-weight:600;margin-top:12px;">Electric Cat Massager</div>
+            </div>
+            <div class="share-options">
+              <div class="share-option" onclick="copyLink('https://petvizo.com/products/electric-cat-massager')">
+                <i class="fas fa-link"></i>
+                <div class="share-label">Copy Link</div>
+              </div>
+              <div class="share-option"><i class="fab fa-x-twitter"></i><div class="share-label">X</div></div>
+              <div class="share-option"><i class="fab fa-facebook"></i><div class="share-label">Facebook</div></div>
+              <div class="share-option"><i class="fab fa-whatsapp"></i><div class="share-label">WhatsApp</div></div>
+              <div class="share-option"><i class="fab fa-linkedin"></i><div class="share-label">LinkedIn</div></div>
+              <div class="share-option"><i class="fab fa-facebook-messenger"></i><div class="share-label">Messenger</div></div>
+              <div class="share-option"><i class="fab fa-snapchat"></i><div class="share-label">Snapchat</div></div>
+              <div class="share-option"><i class="fas fa-envelope"></i><div class="share-label">Email</div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Electric Mouse Interactive Cat Toy with Beetle -->
+        <div class="product-link-row">
+          <div class="link-btn link-btn-with-dots" style="display:flex;align-items:center;gap:12px;flex:1;">
+            <a href="https://petvizo.com/products/electric-mouse-interactive-cat-toy-with-beetle" target="_blank" style="display:flex;align-items:center;gap:12px;flex:1;text-decoration:none;color:inherit;">
+              <img src="https://petvizo.com/cdn/shop/files/flwLEkG8Zr9B5pSG.webp?v=1758965885&width=823" alt="Electric Mouse Interactive Cat Toy with Beetle" style="width:48px;height:48px;object-fit:cover;border-radius:8px;order:-1;">
+              <span>Electric Mouse Interactive Cat Toy with Beetle</span>
+            </a>
+            <button class="dots-btn" onclick="openSharePopup('mousebeetle')" tabindex="0">
+              <span class="dots-icon">&#8942;</span>
+            </button>
+          </div>
+        </div>
+        <div id="share-popup-mousebeetle" class="share-popup">
+          <div class="share-popup-content">
+            <span class="close-popup" onclick="closeSharePopup('mousebeetle')">&times;</span>
+            <div class="share-product-card">
+              <img src="https://petvizo.com/cdn/shop/files/flwLEkG8Zr9B5pSG.webp?v=1758965885&width=823" alt="Electric Mouse Interactive Cat Toy with Beetle" style="width:80px;height:80px;object-fit:cover;border-radius:12px;">
+              <div style="font-weight:600;margin-top:12px;">Electric Mouse Interactive Cat Toy with Beetle</div>
+            </div>
+            <div class="share-options">
+              <div class="share-option" onclick="copyLink('https://petvizo.com/products/electric-mouse-interactive-cat-toy-with-beetle')">
+                <i class="fas fa-link"></i>
+                <div class="share-label">Copy Link</div>
+              </div>
+              <div class="share-option"><i class="fab fa-x-twitter"></i><div class="share-label">X</div></div>
+              <div class="share-option"><i class="fab fa-facebook"></i><div class="share-label">Facebook</div></div>
+              <div class="share-option"><i class="fab fa-whatsapp"></i><div class="share-label">WhatsApp</div></div>
+              <div class="share-option"><i class="fab fa-linkedin"></i><div class="share-label">LinkedIn</div></div>
+              <div class="share-option"><i class="fab fa-facebook-messenger"></i><div class="share-label">Messenger</div></div>
+              <div class="share-option"><i class="fab fa-snapchat"></i><div class="share-label">Snapchat</div></div>
+              <div class="share-option"><i class="fas fa-envelope"></i><div class="share-label">Email</div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Flappy Chirp Bird -->
+        <div class="product-link-row">
+          <div class="link-btn link-btn-with-dots" style="display:flex;align-items:center;gap:12px;flex:1;">
+            <a href="https://petvizo.com/products/potaroma-cat-toys-rechargeable-flapping-bird-sparrow-lifelike-chirp-tweet-touch-activated-kitten-toy-interactive-cat-exercise-toys-for-all-breeds-cat-kicker-catnip-toys-4-0-inches" target="_blank" style="display:flex;align-items:center;gap:12px;flex:1;text-decoration:none;color:inherit;">
+              <img src="https://petvizo.com/cdn/shop/files/flying-bird-9.jpg?v=1757329571&width=1100" alt="Flappy Chirp Bird" style="width:48px;height:48px;object-fit:cover;border-radius:8px;order:-1;">
+              <span>Flappy Chirp Bird</span>
+            </a>
+            <button class="dots-btn" onclick="openSharePopup('flappybird')" tabindex="0">
+              <span class="dots-icon">&#8942;</span>
+            </button>
+          </div>
+        </div>
+        <div id="share-popup-flappybird" class="share-popup">
+          <div class="share-popup-content">
+            <span class="close-popup" onclick="closeSharePopup('flappybird')">&times;</span>
+            <div class="share-product-card">
+              <img src="https://petvizo.com/cdn/shop/files/flying-bird-9.jpg?v=1757329571&width=1100" alt="Flappy Chirp Bird" style="width:80px;height:80px;object-fit:cover;border-radius:12px;">
+              <div style="font-weight:600;margin-top:12px;">Flappy Chirp Bird</div>
+            </div>
+            <div class="share-options">
+              <div class="share-option" onclick="copyLink('https://petvizo.com/products/potaroma-cat-toys-rechargeable-flapping-bird-sparrow-lifelike-chirp-tweet-touch-activated-kitten-toy-interactive-cat-exercise-toys-for-all-breeds-cat-kicker-catnip-toys-4-0-inches')">
+                <i class="fas fa-link"></i>
+                <div class="share-label">Copy Link</div>
+              </div>
+              <div class="share-option"><i class="fab fa-x-twitter"></i><div class="share-label">X</div></div>
+              <div class="share-option"><i class="fab fa-facebook"></i><div class="share-label">Facebook</div></div>
+              <div class="share-option"><i class="fab fa-whatsapp"></i><div class="share-label">WhatsApp</div></div>
+              <div class="share-option"><i class="fab fa-linkedin"></i><div class="share-label">LinkedIn</div></div>
+              <div class="share-option"><i class="fab fa-facebook-messenger"></i><div class="share-label">Messenger</div></div>
+              <div class="share-option"><i class="fab fa-snapchat"></i><div class="share-label">Snapchat</div></div>
+              <div class="share-option"><i class="fas fa-envelope"></i><div class="share-label">Email</div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pet Hair Remover Glove -->
+        <div class="product-link-row">
+          <div class="link-btn link-btn-with-dots" style="display:flex;align-items:center;gap:12px;flex:1;">
+            <a href="https://petvizo.com/products/pet-hair-remover-glove-dual-sided-deshedding-mitt-for-dogs-cats-rabbits" target="_blank" style="display:flex;align-items:center;gap:12px;flex:1;text-decoration:none;color:inherit;">
+              <img src="https://petvizo.com/cdn/shop/files/JnrQgLT7fF3FSrdy.webp?v=1757249824&width=823" alt="Pet Hair Remover Glove" style="width:48px;height:48px;object-fit:cover;border-radius:8px;order:-1;">
+              <span>Pet Hair Remover Glove</span>
+            </a>
+            <button class="dots-btn" onclick="openSharePopup('hairglove')" tabindex="0">
+              <span class="dots-icon">&#8942;</span>
+            </button>
+          </div>
+        </div>
+        <div id="share-popup-hairglove" class="share-popup">
+          <div class="share-popup-content">
+            <span class="close-popup" onclick="closeSharePopup('hairglove')">&times;</span>
+            <div class="share-product-card">
+              <img src="https://petvizo.com/cdn/shop/files/JnrQgLT7fF3FSrdy.webp?v=1757249824&width=823" alt="Pet Hair Remover Glove" style="width:80px;height:80px;object-fit:cover;border-radius:12px;">
+              <div style="font-weight:600;margin-top:12px;">Pet Hair Remover Glove</div>
+            </div>
+            <div class="share-options">
+              <div class="share-option" onclick="copyLink('https://petvizo.com/products/pet-hair-remover-glove-dual-sided-deshedding-mitt-for-dogs-cats-rabbits')">
+                <i class="fas fa-link"></i>
+                <div class="share-label">Copy Link</div>
+              </div>
+              <div class="share-option"><i class="fab fa-x-twitter"></i><div class="share-label">X</div></div>
+              <div class="share-option"><i class="fab fa-facebook"></i><div class="share-label">Facebook</div></div>
+              <div class="share-option"><i class="fab fa-whatsapp"></i><div class="share-label">WhatsApp</div></div>
+              <div class="share-option"><i class="fab fa-linkedin"></i><div class="share-label">LinkedIn</div></div>
+              <div class="share-option"><i class="fab fa-facebook-messenger"></i><div class="share-label">Messenger</div></div>
+              <div class="share-option"><i class="fab fa-snapchat"></i><div class="share-label">Snapchat</div></div>
+              <div class="share-option"><i class="fas fa-envelope"></i><div class="share-label">Email</div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pet Nail Clippers for Dogs and Cats -->
+        <div class="product-link-row">
+          <div class="link-btn link-btn-with-dots" style="display:flex;align-items:center;gap:12px;flex:1;">
+            <a href="https://petvizo.com/products/pet-nail-clippers-for-dogs-and-cats" target="_blank" style="display:flex;align-items:center;gap:12px;flex:1;text-decoration:none;color:inherit;">
+              <img src="https://petvizo.com/cdn/shop/files/QxEdIOwul1aB7o6k.webp?v=1759210883&width=823" alt="Pet Nail Clippers for Dogs and Cats" style="width:48px;height:48px;object-fit:cover;border-radius:8px;order:-1;">
+              <span>Pet Nail Clippers for Dogs and Cats</span>
+            </a>
+            <button class="dots-btn" onclick="openSharePopup('nailclippers')" tabindex="0">
+              <span class="dots-icon">&#8942;</span>
+            </button>
+          </div>
+        </div>
+        <div id="share-popup-nailclippers" class="share-popup">
+          <div class="share-popup-content">
+            <span class="close-popup" onclick="closeSharePopup('nailclippers')">&times;</span>
+            <div class="share-product-card">
+              <img src="https://petvizo.com/cdn/shop/files/QxEdIOwul1aB7o6k.webp?v=1759210883&width=823" alt="Pet Nail Clippers for Dogs and Cats" style="width:80px;height:80px;object-fit:cover;border-radius:12px;">
+              <div style="font-weight:600;margin-top:12px;">Pet Nail Clippers for Dogs and Cats</div>
+            </div>
+            <div class="share-options">
+              <div class="share-option" onclick="copyLink('https://petvizo.com/products/pet-nail-clippers-for-dogs-and-cats')">
+                <i class="fas fa-link"></i>
+                <div class="share-label">Copy Link</div>
+              </div>
+              <div class="share-option"><i class="fab fa-x-twitter"></i><div class="share-label">X</div></div>
+              <div class="share-option"><i class="fab fa-facebook"></i><div class="share-label">Facebook</div></div>
+              <div class="share-option"><i class="fab fa-whatsapp"></i><div class="share-label">WhatsApp</div></div>
+              <div class="share-option"><i class="fab fa-linkedin"></i><div class="share-label">LinkedIn</div></div>
+              <div class="share-option"><i class="fab fa-facebook-messenger"></i><div class="share-label">Messenger</div></div>
+              <div class="share-option"><i class="fab fa-snapchat"></i><div class="share-label">Snapchat</div></div>
+              <div class="share-option"><i class="fas fa-envelope"></i><div class="share-label">Email</div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Plush Shell Shaped Pet Bed -->
+        <div class="product-link-row">
+          <div class="link-btn link-btn-with-dots" style="display:flex;align-items:center;gap:12px;flex:1;">
+            <a href="https://petvizo.com/products/plush-shell-shaped-pet-bed" target="_blank" style="display:flex;align-items:center;gap:12px;flex:1;text-decoration:none;color:inherit;">
+              <img src="https://petvizo.com/cdn/shop/files/N9Xv7KAZxXGbvqbn.webp?v=1758818790&width=823" alt="Plush Shell Shaped Pet Bed" style="width:48px;height:48px;object-fit:cover;border-radius:8px;order:-1;">
+              <span>Plush Shell Shaped Pet Bed</span>
+            </a>
+            <button class="dots-btn" onclick="openSharePopup('shellbed')" tabindex="0">
+              <span class="dots-icon">&#8942;</span>
+            </button>
+          </div>
+        </div>
+        <div id="share-popup-shellbed" class="share-popup">
+          <div class="share-popup-content">
+            <span class="close-popup" onclick="closeSharePopup('shellbed')">&times;</span>
+            <div class="share-product-card">
+              <img src="https://petvizo.com/cdn/shop/files/N9Xv7KAZxXGbvqbn.webp?v=1758818790&width=823" alt="Plush Shell Shaped Pet Bed" style="width:80px;height:80px;object-fit:cover;border-radius:12px;">
+              <div style="font-weight:600;margin-top:12px;">Plush Shell Shaped Pet Bed</div>
+            </div>
+            <div class="share-options">
+              <div class="share-option" onclick="copyLink('https://petvizo.com/products/plush-shell-shaped-pet-bed')">
+                <i class="fas fa-link"></i>
+                <div class="share-label">Copy Link</div>
+              </div>
+              <div class="share-option"><i class="fab fa-x-twitter"></i><div class="share-label">X</div></div>
+              <div class="share-option"><i class="fab fa-facebook"></i><div class="share-label">Facebook</div></div>
+              <div class="share-option"><i class="fab fa-whatsapp"></i><div class="share-label">WhatsApp</div></div>
+              <div class="share-option"><i class="fab fa-linkedin"></i><div class="share-label">LinkedIn</div></div>
+              <div class="share-option"><i class="fab fa-facebook-messenger"></i><div class="share-label">Messenger</div></div>
+              <div class="share-option"><i class="fab fa-snapchat"></i><div class="share-label">Snapchat</div></div>
+              <div class="share-option"><i class="fas fa-envelope"></i><div class="share-label">Email</div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PurePaws Organic Cat Grass -->
+        <div class="product-link-row">
+          <div class="link-btn link-btn-with-dots" style="display:flex;align-items:center;gap:12px;flex:1;">
+            <a href="https://petvizo.com/products/purepaws-organic-cat-grass" target="_blank" style="display:flex;align-items:center;gap:12px;flex:1;text-decoration:none;color:inherit;">
+              <img src="https://petvizo.com/cdn/shop/files/XzYFjX4vTISR8tdcXu6P.webp?v=1758896498&width=823" alt="PurePaws Organic Cat Grass" style="width:48px;height:48px;object-fit:cover;border-radius:8px;order:-1;">
+              <span>PurePaws Organic Cat Grass</span>
+            </a>
+            <button class="dots-btn" onclick="openSharePopup('catgrass')" tabindex="0">
+              <span class="dots-icon">&#8942;</span>
+            </button>
+          </div>
+        </div>
+        <div id="share-popup-catgrass" class="share-popup">
+          <div class="share-popup-content">
+            <span class="close-popup" onclick="closeSharePopup('catgrass')">&times;</span>
+            <div class="share-product-card">
+              <img src="https://petvizo.com/cdn/shop/files/XzYFjX4vTISR8tdcXu6P.webp?v=1758896498&width=823" alt="PurePaws Organic Cat Grass" style="width:80px;height:80px;object-fit:cover;border-radius:12px;">
+              <div style="font-weight:600;margin-top:12px;">PurePaws Organic Cat Grass</div>
+            </div>
+            <div class="share-options">
+              <div class="share-option" onclick="copyLink('https://petvizo.com/products/purepaws-organic-cat-grass')">
+                <i class="fas fa-link"></i>
+                <div class="share-label">Copy Link</div>
+              </div>
+              <div class="share-option"><i class="fab fa-x-twitter"></i><div class="share-label">X</div></div>
+              <div class="share-option"><i class="fab fa-facebook"></i><div class="share-label">Facebook</div></div>
+              <div class="share-option"><i class="fab fa-whatsapp"></i><div class="share-label">WhatsApp</div></div>
+              <div class="share-option"><i class="fab fa-linkedin"></i><div class="share-label">LinkedIn</div></div>
+              <div class="share-option"><i class="fab fa-facebook-messenger"></i><div class="share-label">Messenger</div></div>
+              <div class="share-option"><i class="fab fa-snapchat"></i><div class="share-label">Snapchat</div></div>
+              <div class="share-option"><i class="fas fa-envelope"></i><div class="share-label">Email</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+        <!-- <div class="links">
+      <a class="link-btn" href="https://petvizo.com" target="_blank"><i class="fas fa-store"></i> Visit Our Store</a>
+      <a class="link-btn" href="https://instagram.com/yourpetshop" target="_blank"><i class="fab fa-instagram"></i> Instagram</a>
+      <a class="link-btn" href="https://wa.me/1234567890" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+      <a class="link-btn" href="mailto:support@petvizo.com" target="_blank"><i class="fas fa-envelope"></i> Email Us</a>
+    </div> -->
+
+    <div class="socials">
+      <a href="https://instagram.com/yourpetshop" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://wa.me/1234567890" target="_blank"><i class="fab fa-whatsapp"></i></a>
+      <a href="mailto:support@petvizo.com" target="_blank"><i class="fas fa-envelope"></i></a>
+    </div>
+  </div>
+<script src="script.js"></script>
+</body>
+</html>
