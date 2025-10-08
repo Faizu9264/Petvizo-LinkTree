@@ -88,14 +88,14 @@ p {
 .links {
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 12px;
   width: 100%;
 }
 
 .product-link-row {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 8px;
   width: 100%;
 }
 
@@ -115,10 +115,10 @@ p {
   align-items: center;
   justify-content: flex-start;
   gap: 12px;
-  margin-bottom: 8px;
+  margin-bottom: 6px;
   position: relative;
   width: 100%;
-  min-height: 68px;
+  min-height: 76px;
 }
 
 .link-btn-with-dots {

@@ -80,9 +80,10 @@ export default function SharePopup({ product, isOpen, onClose }: SharePopupProps
           <Image
             src={product.image}
             alt={product.name}
-            width={80}
-            height={80}
-            className="w-20 h-20 object-cover rounded-xl"
+            width={100}
+            height={100}
+            className="w-25 h-25 object-cover rounded-xl"
+            style={{ width: '100px', height: '100px' }}
           />
           <div className="font-semibold mt-3 text-center">{product.name}</div>
         </div>

@@ -7,6 +7,18 @@ export const profileData: ProfileData = {
   profileImage: "https://images.unsplash.com/photo-1518717758536-85ae29035b6d?auto=format&fit=facearea&w=256&h=256&facepad=2",
   products: [
     {
+      id: "doghalloweencostumes",
+      name: "Dog Halloween Costumes",
+      url: "https://petvizo.com/products/pet-products-clothing",
+      image: "https://petvizo.com/cdn/shop/files/photo_6282812795388628080_y.jpg?v=1759915349&width=823"
+    },
+    {
+      id: "nailclippers",
+      name: "Pet Nail Clippers for Dogs and Cats",
+      url: "https://petvizo.com/products/pet-nail-clippers-for-dogs-and-cats",
+      image: "https://petvizo.com/cdn/shop/files/QxEdIOwul1aB7o6k.webp?v=1759210883&width=823"
+    },
+    {
       id: "batwings",
       name: "Halloween Pet Bat Wings Costume for Dogs and Cats",
       url: "https://petvizo.com/products/halloween-pet-bat-wings-costume-for-dogs-and-cats",
@@ -43,12 +55,6 @@ export const profileData: ProfileData = {
       image: "https://petvizo.com/cdn/shop/files/xXWEoiQtMHc4R2eXPsua.webp?v=1758946508&width=823"
     },
     {
-      id: "catmassager",
-      name: "Electric Cat Massager",
-      url: "https://petvizo.com/products/electric-cat-massager",
-      image: "https://petvizo.com/cdn/shop/files/AEK7bDlZEJISvzSR.webp?v=1757329423&width=823"
-    },
-    {
       id: "mousebeetle",
       name: "Electric Mouse Interactive Cat Toy with Beetle",
       url: "https://petvizo.com/products/electric-mouse-interactive-cat-toy-with-beetle",
@@ -67,22 +73,16 @@ export const profileData: ProfileData = {
       image: "https://petvizo.com/cdn/shop/files/JnrQgLT7fF3FSrdy.webp?v=1757249824&width=823"
     },
     {
-      id: "nailclippers",
-      name: "Pet Nail Clippers for Dogs and Cats",
-      url: "https://petvizo.com/products/pet-nail-clippers-for-dogs-and-cats",
-      image: "https://petvizo.com/cdn/shop/files/QxEdIOwul1aB7o6k.webp?v=1759210883&width=823"
-    },
-    {
       id: "shellbed",
       name: "Plush Shell Shaped Pet Bed",
       url: "https://petvizo.com/products/plush-shell-shaped-pet-bed",
       image: "https://petvizo.com/cdn/shop/files/N9Xv7KAZxXGbvqbn.webp?v=1758818790&width=823"
     },
     {
-      id: "catgrass",
-      name: "PurePaws Organic Cat Grass",
-      url: "https://petvizo.com/products/purepaws-organic-cat-grass",
-      image: "https://petvizo.com/cdn/shop/files/XzYFjX4vTISR8tdcXu6P.webp?v=1758896498&width=823"
+      id: "pawtrimmer",
+      name: "Pets Paw Trimmer w/ LED Light",
+      url: "https://petvizo.com/products/pets-paw-trimmer-w-led-light",
+      image: "https://petvizo.com/cdn/shop/files/f6WTua5Q7ujUQRtB.webp?v=1759916418&width=823"
     }
   ]
 };
