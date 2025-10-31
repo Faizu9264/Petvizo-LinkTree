@@ -7,6 +7,12 @@ export const profileData: ProfileData = {
   profileImage: "https://images.unsplash.com/photo-1518717758536-85ae29035b6d?auto=format&fit=facearea&w=256&h=256&facepad=2",
   products: [
     {
+      id: "hoovercleanslate",
+      name: "Hoover CleanSlate Pet Spot Cleaner",
+      url: "https://petvizo.com/products/hoover-cleanslate-portable-carpet-and-upholstery-pet-spot-cleaner-fh14010",
+      image: "https://petvizo.com/cdn/shop/files/Sfc5aa7599be24dab8576a0fb6a21e954S.webp?v=1761914685&width=823"
+    },
+    {
       id: "doghalloweencostumes",
       name: "Dog Halloween Costumes",
       url: "https://petvizo.com/products/pet-products-clothing",
